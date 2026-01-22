@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtMenu</title>
+  <link rel="shortcut icon" href="fotos/artmeu.ico.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header com Menu de Navegação -->
+    <header id="inicio">
+        <section>
+
+         ARTMENU
+            <nav>
+            </a>
+                <ul class="menu-principal">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </section>
+    </header>
+
+<img src="fotos/logodomenu2.png" alt="logo" width="1500" height="400">   <!-- Seção Home -->
+    <section id="home">
+        
+        <div class="home-container">
+            <div class="content">
+                <h3>O MELHOR LUGAR PARA CRIAÇÃO DO SEU CARDÁPIO</h3>
+                <a href="#contato" class="btn">Faça seu orçamento</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Hero -->
+    <section id="hero">
+        <h1>Bem vindo ao ARTMENU</h1>
+        <p>Aonde seu cardápio vira estratégia, você encontra as melhores opções de base, concepção e criação de cardápios e menus, configuramos também QR-CODE e links integrados.</p>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre">
+        <h1 class="title">Sobre <span>nós</span></h1>
+        <div class="row">
+            <div class="container-image">
+                <img src="fotos/img2.png" alt="img.sobre-nos">
+            </div>
+            <div class="content">
+                <p>A ArtMenu nasceu pra transformar cardápios em experiências digitais. Ajudamos restaurantes e lanchonetes a levarem seus cardápios para o online de forma simples, bonita e fácil de usar. Aqui, cada cardápio pensado para combinar com o estilo do seu negócio e facilitar a vida do seu cliente.</p>
+                <h1>O que fazemos</h1>
+                <ul type="square">
+                    <li>Criação de cardápios digitais.</li>
+                    <li>Cardápios acessíveis por link ou QR-CODE.</li>
+                    <li>Organização de produtos, preços e categorias.</li>
+                    <li>Design moderno e fácil de usar.</li>
+                    <li>Atualizações rápidas sempre que necessário.</li>
+                </ul>
+                <a href="#servicos" class="btn">Saiba mais</a>
+            </div>
+        </div>
+        <img src="fotos/img2.png" alt="exemplo.cardapio" width="300px">
+        <img src="fotos/img4.png" alt="exemploimg4." width="500px">
+        <img src="fotos/img3.png" alt="exemplo" width="400px">
+    </section>
+
+    <!-- Seção Serviços com Cards -->
+    <section id="servicos">
+        <h1>Serviços personalizados</h1>
+        <p>Todo cardápio feito sob medida, você envia o briefing, nossa equipe cria artes exclusivas com fotos apetitosas, engenharia de menu para maximizar vendas e provas digitais para aprovação antes da produção. Suportamos tradução em múltiplos idiomas e integração com plataformas de delivery.</p>
+        
+        <h1>Como funciona</h1>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>1. Contato</h3>
+                <p>A empresa entra em contato com ArtMenu para solicitar cardápios digitais.</p>
+            </div>
+            <div class="service-card">
+                <h3>2. Planejamento</h3>
+                <p>Recebemos todas as informações do cardápio e entendemos a identidade do negócio.</p>
+            </div>
+            <div class="service-card">
+                <h3>3. Criação</h3>
+                <p>Desenvolvemos o cardápio digital com design moderno e organizado.</p>
+            </div>
+            <div class="service-card">
+                <h3>4. Entrega</h3>
+                <p>Entregamos o QR-Code pronto para uso.</p>
+            </div>
+            <div class="service-card">
+                <h3>5. Experiência do cliente</h3>
+                <p>Os clientes acessam o cardápio facilmente pelo celular.</p>
+            </div>
+        </div>
+
+        <img src="fotos/img.png" alt="consultoria">
+        
+        <h1>Vantagens para Seu Negócio</h1>
+        <p>Compre online de forma simples, com preços acessíveis, logística eficiente para São Paulo, Rio e todo o país, e foco em agilidade para reduzir custos e atrair mais clientes. Nossos modelos combinam tradição impressa com inovação digital, ajudando a influenciar pedidos e vendas.</p>
+        <img src="fotos/img32.png" alt="cardapio">
+        <img src="fotos/img5.png" alt="cardapio2">
+    </section>
+
+    <!-- Seção Contato com Formulário -->
+    <section id="contato" class="contato">
+        <footer>
+            <h2>Contato</h2>
+            
+            <!-- Formulário de Contato com Validação -->
+            <div class="form-container">
+                <form id="contactForm" onsubmit="return validateForm(event)">
+                    <div class="form-group">
+                        <input type="text" id="nome" name="nome" placeholder="Seu Nome" required>
+                        <div class="error" id="error-nome"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Seu Email" required>
+                        <div class="error" id="error-email"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="telefone" name="telefone" placeholder="Seu Telefone">
+                        <div class="error" id="error-telefone"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Sua Mensagem" required></textarea>
+                        <div class="error" id="error-mensagem"></div>
+                    </div>
+                    <button type="submit">Enviar Mensagem</button>
+                </form>
+            </div>
+
+            <p>Entre em contato pelo e-mail: <a href="mailto:contato@artmenu.com.br">contato@artmenu.com.br</a></p>
+            <p>WhatsApp: (31) 97142-5728</p>
+            <p>Instagram: <a href="https://instagram.com/artmenu.digital">@artmenu.digital</a></p>
+            <p>Site: <a href="https://www.artmenu.com">www.artmenu.com</a></p>
+            <p>Atendimento: Segunda a sexta, 9h às 18h</p>
+            <p>&copy; 2026 ARTMENU. Todos os direitos reservados.</p>
+        </footer>
+    </section>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/31971425728?text=Olá! Gostaria de saber mais sobre cardápios digitais." target="_blank" class="whatsapp-float">
+        <svg enable-background="new 0 0 512 512" width="50" height="50" version="1.1" viewBox="0 0 512 512" xml:space="preserve" xmlns="http://www.w3.org/2000/svg">
+            <path d="M256.064,0h-0.128l0,0C114.784,0,0,114.816,0,256c0,56,18.048,107.904,48.736,150.048l-31.904,95.104l98.4-31.456C155.712,496.512,204,512,256.064,512C397.216,512,512,397.152,512,256S397.216,0,256.064,0z" fill="#4CAF50"/>
+            <path d="m405.02 361.5c-6.176 17.44-30.688 31.904-50.24 36.128-13.376 2.848-30.848 5.12-89.664-19.264-75.232-31.168-123.68-107.62-127.46-112.58-3.616-4.96-30.4-40.48-30.4-77.216s18.656-54.624 26.176-62.304c6.176-6.304 16.384-9.184 26.176-9.184 3.168 0 6.016 0.16 8.576 0.288 7.52 0.32 11.296 0.768 16.256 12.64 6.176 14.88 21.216 51.616 23.008 55.392 1.824 3.776 3.648 8.896 1.088 13.856-2.4 5.12-4.512 7.392-8.288 11.744s-7.36 7.68-11.136 12.352c-3.456 4.064-7.36 8.416-3.008 15.936 4.352 7.36 19.392 31.904 41.536 51.616 28.576 25.44 51.744 33.568 60.032 37.024 6.176 2.56 13.536 1.952 18.048-2.848 5.728-6.176 12.8-16.416 20-26.496 5.12-7.232 11.584-8.128 18.368-5.568 6.912 2.4 43.488 20.48 51.008 24.224 7.52 3.776 12.48 5.568 14.304 8.736 1.792 3.168 1.792 18.048-4.384 35.52z" fill="#FAFAFA"/>
+        </svg>
+    </a>
+
+    <!-- JavaScript para Validação do Formulário -->
+    <script>
+        function validateForm(event) {
+            event.preventDefault();
+            
+            const nome = document.getElementById('nome').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const mensagem = document.getElementById('mensagem').value.trim();
+            let isValid = true;
+
+            // Limpar mensagens de erro anteriores
+            document.querySelectorAll('.error').forEach(el => el.textContent = '');
+
+            // Validar Nome
+            if (nome === '') {
+                document.getElementById('error-nome').textContent = 'Nome é obrigatório.';
+                isValid = false;
+            }
+
+            // Validar Email
+            const emailRegex = /^[^s@]+@[^s@]+.[^s@]+$/;
+            if (email === '') {
+                document.getElementById('error-email').textContent = 'Email é obrigatório.';
+                isValid = false;
+            } else if (!emailRegex.test(email)) {
+                document.getElementById('error-email').textContent = 'Email inválido.';
+                isValid = false;
+            }
+
+            // Validar Mensagem
+            if (mensagem === '') {
+                document.getElementById('error-mensagem').textContent = 'Mensagem é obrigatória.';
+                isValid = false;
+            }
+
+            if (isValid) {
+                alert('Mensagem enviada com sucesso! Em breve entraremos em contato.');
+                document.getElementById('contactForm').reset();
+            }
+
+            return isValid;
+        }
+
+        // Smooth scroll para âncoras
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
